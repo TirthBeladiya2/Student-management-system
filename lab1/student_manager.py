@@ -8,7 +8,7 @@ This program demonstrates:
 - Lists and dictionaries
 - Python docstrings and comments
 - The datetime package
-- The statistics package
+- The statistics package 
 - Functions and formatted output
 
 Run:
