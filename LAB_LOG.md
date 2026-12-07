@@ -43,3 +43,42 @@ What I want to improve
 I want to become more confident using Python functions, dictionaries and lists.
 
 I also want to learn how to save and retrieve student records from external files.
+
+
+
+Lab 2 – Adding Students and Saving Them
+
+Week: 6
+
+Unit: Unit 6 – Exploring Functions in Python
+
+What I completed
+Updated my Student Management System.
+Created functions to load and save student records.
+Used JSON to store student information.
+Created a function to generate unique student IDs.
+Created a grade band function.
+Created a function to add new students.
+Added phone number input.
+Created a class average function.
+What I learned
+
+I learned how functions use parameters and return values.
+
+I learned how JSON files can store student records so the information is available again when the program is restarted.
+
+I also learned how to use functions inside other functions.
+
+Programming decision
+
+I made create_student() return a dictionary rather than saving the student directly. This allows the main() function to control when the new student is added and saved.
+
+Problem encountered
+
+One problem is that users can enter dates in the wrong format. This can cause a ValueError when Python tries to convert the date.
+
+I will learn how to handle incorrect input in Lab 3.
+
+What I want to improve
+
+I want to become more confident with Python functions, parameters, return values and data persistence.
