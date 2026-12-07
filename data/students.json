@@ -1,0 +1,49 @@
+
+[
+  {
+    "id": 1,
+    "name": "Ada Lovelace",
+    "email": "ada.lovelace@uni.ac.uk",
+    "course": "Software Development",
+    "start_date": "2025-09-22",
+    "status": "Enrolled",
+    "marks": {
+      "Python": 78,
+      "Databases": 65
+    }
+  },
+  {
+    "id": 2,
+    "name": "Alan Turing",
+    "email": "alan.turing@uni.ac.uk",
+    "course": "Data Science",
+    "start_date": "2024-09-23",
+    "status": "Enrolled",
+    "marks": {
+      "Statistics": 55,
+      "Machine Learning": 48
+    }
+  },
+  {
+    "id": 3,
+    "name": "Grace Hopper",
+    "email": "grace.hopper@uni.ac.uk",
+    "course": "Cyber Security",
+    "start_date": "2027-01-25",
+    "status": "Applied",
+    "marks": {}
+  },
+  {
+    "id": 4,
+    "name": "Emily Johnson",
+    "email": "emily.johnson@uni.ac.uk",
+    "course": "Software Development",
+    "start_date": "2025-09-22",
+    "status": "Enrolled",
+    "phone": "07123456789",
+    "marks": {
+      "Python": 85,
+      "Databases": 75
+    }
+  }
+]
